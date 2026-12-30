@@ -26,13 +26,4 @@ An end-to-end customer analytics project built on the **UCI Online Retail II** d
 └── Power Bi/                            # Ecommerce.pbix & exported Ecommerce.pdf
 ```
 
-## Run the Interactive Dashboard Locally
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
 
-## Deploy for Free (Streamlit Community Cloud)
-1. Push this repository to GitHub (the `.gitignore` automatically skips the large raw Excel & cleaned CSV files).
-2. Visit [share.streamlit.io](https://share.streamlit.io) → sign in with GitHub → **New app**.
-3. Select this repo, branch `main`, main file path `app.py` → **Deploy**.
