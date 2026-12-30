@@ -26,10 +26,29 @@ st.markdown(
     <style>
         .block-container { padding-top: 1.5rem; padding-bottom: 2rem; }
         div[data-testid="stMetric"] {
-            background-color: #f8fafc;
-            border: 1px solid #e2e8f0;
+            background-color: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-left: 4px solid #2b6cb0;
             border-radius: 10px;
-            padding: 12px 16px;
+            padding: 14px 16px;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+        }
+        div[data-testid="stMetricLabel"] p,
+        div[data-testid="stMetricLabel"] label {
+            color: #475569 !important;
+            font-weight: 600 !important;
+            font-size: 0.9rem !important;
+        }
+        div[data-testid="stMetricValue"] > div {
+            color: #0f172a !important;
+            font-weight: 700 !important;
+        }
+        div[data-testid="stMetricDelta"] > div {
+            color: #1e40af !important;
+            font-weight: 600 !important;
+        }
+        div[data-testid="stMetricDelta"] svg {
+            fill: #1e40af !important;
         }
     </style>
     """,
