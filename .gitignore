@@ -1,0 +1,15 @@
+# Large raw & intermediate data files (exceed GitHub limits)
+online_retail_II.xlsx
+cleaned_online_retail_II.csv
+
+# Python / Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
